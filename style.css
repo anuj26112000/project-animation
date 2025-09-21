@@ -1,0 +1,43 @@
+  body {
+      margin: 0;
+      padding: 0;
+      background: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Logo fixed in top-left corner */
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 100px;
+      z-index: 10;
+    }
+
+    /* Slideshow images */
+    .slideshow {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slideshow img {
+  position: absolute;  /* This makes images overlay */
+  max-width: 80%;    /* This limits image size */
+  max-height: 80%;   /* This limits image size */
+  opacity: 0;  
+    }
+  
